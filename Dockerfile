@@ -1,4 +1,6 @@
 FROM eclipse-temurin:21-jre-alpine
+LABEL org.opencontainers.image.source="https://github.com/TheAndrewSAMA/davmail-docker"
+LABEL org.opencontainers.image.description="Multi-arch DavMail Docker image (amd64/arm64)"
 
 ARG DAVMAIL_DIR
 ARG DAVMAIL_VERSION
